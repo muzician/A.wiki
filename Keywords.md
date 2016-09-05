@@ -1,2 +1,4 @@
 defparameter  
 defvar
+defun
+ash 
